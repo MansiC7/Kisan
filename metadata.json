@@ -1,0 +1,6 @@
+{
+  "name": "KISAN — Indian Agriculture & Farming Marketplace",
+  "description": "Where Every Seed Begins a Story. A premium Maharashtra-rooted agriculture and farming e-commerce platform offering plants, heirloom and hybrid seeds, organic fertilizers, fresh produce, crops, and farmer knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

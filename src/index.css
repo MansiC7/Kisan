@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-canopy: #0B271B;
+  --color-forest: #123D2A;
+  --color-moss: #1A4E37;
+  --color-leaf: #4F8A45;
+  --color-sage: #B8DAB9;
+  --color-gold: #D7A84B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #0B271B;
+    color: #EFF7F0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes swayGentle {
+  0%, 100% {
+    transform: rotate(-1.8deg) translateX(0px);
+  }
+  50% {
+    transform: rotate(2.2deg) translateX(4px);
+  }
+}
+
+@keyframes birdGlide {
+  0% {
+    transform: translateX(-8vw) translateY(0px);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.78;
+  }
+  50% {
+    transform: translateX(48vw) translateY(-16px);
+    opacity: 0.85;
+  }
+  88% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateX(108vw) translateY(-6px);
+    opacity: 0;
+  }
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.06) translate3d(-1%, -0.5%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes sunbeamPulse {
+  0%, 100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.animate-sway {
+  animation: swayGentle 6.5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-sway-delayed {
+  animation: swayGentle 8s ease-in-out 1.4s infinite;
+  transform-origin: bottom center;
+}
+
+.animate-bird-1 {
+  animation: birdGlide 24s linear infinite;
+}
+
+.animate-bird-2 {
+  animation: birdGlide 30s linear 6s infinite;
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 28s ease-in-out infinite;
+}
+
+.animate-sunbeam {
+  animation: sunbeamPulse 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sway,
+  .animate-sway-delayed,
+  .animate-bird-1,
+  .animate-bird-2,
+  .animate-ken-burns,
+  .animate-sunbeam {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
