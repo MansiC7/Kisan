@@ -3,7 +3,7 @@
 # Run and deploy your AI Studio app
 
 This contains everything you need to run your app locally.
-
+And if you are lazy here you go: https://kisan-7f2t.onrender.com
 
 ## Run Locally
 
